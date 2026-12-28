@@ -1,0 +1,1 @@
+import{c as e,n,s as t,u as r}from"./motion.-qqB7qt3.js";var i=document.querySelector(`.research`),a=i.querySelectorAll(`.spin`);e(i,e=>{let i=n.matches?0:t(-95,40,r(innerHeight-e.top,0,innerHeight+e.height));a.forEach(e=>e.setAttribute(`transform`,`rotate(${i.toFixed(2)} 522 703)`))});
